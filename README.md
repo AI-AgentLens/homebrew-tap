@@ -1,6 +1,6 @@
 # homebrew-tap
 
-[Security report](https://coverage.aiagentlens.com/v1/admin/repos/homebrew-tap/security)
+[![Security](https://coverage.aiagentlens.com/v1/repos/homebrew-tap/security.svg)](https://coverage.aiagentlens.com/v1/admin/repos/homebrew-tap/security)
 
 Homebrew tap for AI Agent Lens. It has the `agentshield` formula and cask.
 
