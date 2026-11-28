@@ -7,3 +7,7 @@ Homebrew tap for AI Agent Lens. It has the `agentshield` formula and cask.
 ```bash
 brew install --cask ai-agentlens/tap/agentshield
 ```
+
+## License
+
+The files in this repository are MIT licensed. See [LICENSE](LICENSE).
