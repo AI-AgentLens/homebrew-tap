@@ -1,0 +1,9 @@
+# homebrew-tap
+
+[Security report](https://coverage.aiagentlens.com/v1/admin/repos/homebrew-tap/security)
+
+Homebrew tap for AI Agent Lens. It has the `agentshield` formula and cask.
+
+```bash
+brew install --cask ai-agentlens/tap/agentshield
+```
