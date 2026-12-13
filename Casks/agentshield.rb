@@ -2,7 +2,7 @@ cask "agentshield" do
   name "agentshield"
   desc "Runtime security gateway and compliance scanner for LLM agents"
   homepage "https://aiagentlens.com"
-  version "0.2.2827"
+  version "0.2.2828"
 
   livecheck do
     skip "Auto-updated by CI on release."
@@ -13,23 +13,23 @@ cask "agentshield" do
 
   on_macos do
     on_intel do
-      url "https://aiagentlens.com/releases/v0.2.2827/agentshield_0.2.2827_darwin_amd64.tar.gz"
-      sha256 "85fc0cca8e520899a235feabb506b75c04ace9f5f862c0361beafd3b096931c2"
+      url "https://aiagentlens.com/releases/v0.2.2828/agentshield_0.2.2828_darwin_amd64.tar.gz"
+      sha256 "8115fefd863130121c768b47709a53f06dae5eeb51ef0e21730f770441c57a50"
     end
     on_arm do
-      url "https://aiagentlens.com/releases/v0.2.2827/agentshield_0.2.2827_darwin_arm64.tar.gz"
-      sha256 "ca32289bd02f58b7c7f329e24d046f7712171f45b0050f420ff544655a30257a"
+      url "https://aiagentlens.com/releases/v0.2.2828/agentshield_0.2.2828_darwin_arm64.tar.gz"
+      sha256 "fa218daa8107baaf9df7461236561468ca9344d9a0a6cc997dcafc7bcb749c2b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://aiagentlens.com/releases/v0.2.2827/agentshield_0.2.2827_linux_amd64.tar.gz"
-      sha256 "35fd984723fe5c0775e71843b061ed4b0ef8b514f04ad031b18b318fcea726b9"
+      url "https://aiagentlens.com/releases/v0.2.2828/agentshield_0.2.2828_linux_amd64.tar.gz"
+      sha256 "178973951b107b904386bfea9d301a2712425fa456c9932d325dc7cdf440aa6c"
     end
     on_arm do
-      url "https://aiagentlens.com/releases/v0.2.2827/agentshield_0.2.2827_linux_arm64.tar.gz"
-      sha256 "4d774b7005378e4bcfe82ef9ca8d686fcf019e1a35e982145155f863c9a13cd3"
+      url "https://aiagentlens.com/releases/v0.2.2828/agentshield_0.2.2828_linux_arm64.tar.gz"
+      sha256 "8c6afc71858d6420abd6f7b1e07edc495763b3ff0eddaaf217e7b496a37b0dce"
     end
   end
 
