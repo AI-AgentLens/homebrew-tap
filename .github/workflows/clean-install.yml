@@ -64,12 +64,19 @@ jobs:
   #     in AI-AgentLens/oss, which builds from source with Go. Not judged.
   #   trusted: tap and trust ai-agentlens/tap, then every check in
   #     clean-install.sh, which installs with the documented spelling. Judged.
+  # A cask bump (push) runs only the judged case. The four recorded cases
+  # measure what Homebrew does with an untrusted tap, which does not change
+  # with our cask version, so the nightly, manual and PR runs are enough for
+  # them. On 2026-12-17 GitHub ran short of macOS arm64 runners ("The job was
+  # not acquired by Runner of type hosted even after multiple attempts"). Seven
+  # runs that day went red with no failed test, only jobs that never got a
+  # runner. Each bump now asks for 2 arm64 runners instead of 6.
   homebrew7:
     name: homebrew 7 (${{ matrix.case }})
     strategy:
       fail-fast: false
       matrix:
-        case: [qualified, tap-then-name, oss-qualified, oss-tap-then-name, trusted]
+        case: ${{ fromJSON(github.event_name == 'push' && '["trusted"]' || '["qualified", "tap-then-name", "oss-qualified", "oss-tap-then-name", "trusted"]') }}
     runs-on: macos-latest
     # The formula cases install Go and compile; the cask cases take about a minute.
     timeout-minutes: 45
