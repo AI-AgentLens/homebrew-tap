@@ -1,35 +1,34 @@
 cask "agentshield" do
   name "agentshield"
-  desc "Runtime security gateway and compliance scanner for LLM agents"
+  desc "Runtime security gateway for LLM agents"
   homepage "https://aiagentlens.com"
-  version "0.2.2952"
+  version "0.2.2953"
 
   livecheck do
     skip "Auto-updated by CI on release."
   end
 
   binary "agentshield"
-  binary "agentcompliance"
 
   on_macos do
     on_intel do
-      url "https://aiagentlens.com/releases/v0.2.2952/agentshield_0.2.2952_darwin_amd64.tar.gz"
-      sha256 "f6ee32fe7f06cf8d18adaf48a602991fe76285b87da3b264ab9656d64dd4f73f"
+      url "https://aiagentlens.com/releases/v0.2.2953/agentshield_0.2.2953_darwin_amd64.tar.gz"
+      sha256 "d4135580507855e750530ca6b041bcb1f2b11916a0d9299884ca7b12928c681d"
     end
     on_arm do
-      url "https://aiagentlens.com/releases/v0.2.2952/agentshield_0.2.2952_darwin_arm64.tar.gz"
-      sha256 "dec15b58d0439df78e389bb5cfcef874bbf66238f43cf288a8bad5001823bb6b"
+      url "https://aiagentlens.com/releases/v0.2.2953/agentshield_0.2.2953_darwin_arm64.tar.gz"
+      sha256 "d67b6f410c2f005f4ec013ed3d59093cc1e2eac27a2724d9d737b8177e0e4860"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://aiagentlens.com/releases/v0.2.2952/agentshield_0.2.2952_linux_amd64.tar.gz"
-      sha256 "ec42e2d9a4d186218b40dec9ae78c6dc884ebc6d0e8e0defa41b6110948d1cf3"
+      url "https://aiagentlens.com/releases/v0.2.2953/agentshield_0.2.2953_linux_amd64.tar.gz"
+      sha256 "b710168d41dea1f6c93da2e7edcd7a18bc84c7d2fb30d6ed5e3b9167357587c1"
     end
     on_arm do
-      url "https://aiagentlens.com/releases/v0.2.2952/agentshield_0.2.2952_linux_arm64.tar.gz"
-      sha256 "7b2ce26b8f36983689b63c93ad46b7f442a32a1739a13d0f917cadcc082f2b50"
+      url "https://aiagentlens.com/releases/v0.2.2953/agentshield_0.2.2953_linux_arm64.tar.gz"
+      sha256 "fcffac17103abaffd28b8dc2e643b2873ab63689a2a6d3db5045f5bc46cfd14b"
     end
   end
 
@@ -59,9 +58,6 @@ cask "agentshield" do
     on_macos do
       run "/usr/bin/xattr",
           args:         ["-dr", "com.apple.quarantine", "{{staged_path}}/agentshield"],
-          must_succeed: false
-      run "/usr/bin/xattr",
-          args:         ["-dr", "com.apple.quarantine", "{{staged_path}}/agentcompliance"],
           must_succeed: false
     end
   end
@@ -93,9 +89,8 @@ cask "agentshield" do
   }
 
   caveats <<~EOS
-    Two tools installed:
+    Installed:
       agentshield      — Runtime security gateway for AI agents
-      agentcompliance  — Local compliance scanner (semgrep-based)
 
     Quick start:
       agentshield setup
