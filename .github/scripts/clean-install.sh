@@ -111,18 +111,13 @@ if [ "$NO_BREW" = 0 ]; then
   fi
 fi
 
-# --- 2. The binaries run ----------------------------------------------------------
+# --- 2. The binary runs -----------------------------------------------------------
 # A binary macOS refuses on a fresh Mac dies here (SIGKILL, exit 137) or never starts.
 if out=$(agentshield version 2>&1); then
   ok "agentshield runs" "$(echo "$out" | head -2 | tr '\n' ' ')"
 else
   bad "agentshield runs" "exit $?: $(echo "$out" | head -c 200)"
   exit 1
-fi
-if out=$(agentcompliance version 2>&1); then
-  ok "agentcompliance runs" "$(echo "$out" | head -1)"
-else
-  bad "agentcompliance runs" "exit $?: $(echo "$out" | head -c 200)"
 fi
 
 # --- 3. Connect it to Claude Code (docs step 2) ----------------------------------
